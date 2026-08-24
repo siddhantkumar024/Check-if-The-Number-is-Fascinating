@@ -1,0 +1,1 @@
+# Check-if-The-Number-is-Fascinating
